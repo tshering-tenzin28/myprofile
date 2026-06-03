@@ -1,0 +1,53 @@
+body {
+  background-color: lightcyan;
+  height: 100%;
+}
+#wrapper{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+}
+
+.card{
+    background-color:hotpink;
+    padding: 10px 10px 10px 10px;
+    margin: 10px;
+}
+.box1{
+    flex-grow: 2;
+    
+}
+.box1 .image-card{
+    width: 200px;
+    height: 200px;
+    margin: 1px auto;
+    overflow: hidden;
+}
+.image-card img{
+    width: 100%;
+    object-fit: cover;
+}
+.text-card{
+    margin: auto;
+    text-align: center;
+}
+.box2{
+   flex-grow: 3;
+}
+.item-containers{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+}
+.items img{
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+
+}
+.items{
+    width: 30%;
+    text-align: center;
+    
+}
